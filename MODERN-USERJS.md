@@ -22,6 +22,6 @@ For discoverability,
 
 # You don't need `GM_*` api
 
-Greasemonkey was born in 2005, even ealier than jQuery(2006), so is `GM_*` api, back in those days it was a great help. But browsers nowadays are evolved vastly, we should make use of that.
+Greasemonkey was born in 2005, even ealier than jQuery(2006), so is `GM_*` api. Back in those days it was a great help. But browsers nowadays are evolved vastly, we should make use of that.
 
 [npm-security-policy]: https://www.npmjs.com/policies/security
