@@ -1,6 +1,4 @@
-# Modern Userjs
-
-To userscript authors, here's what I thought a modern userjs should be:
+To userscript authors, here's what I think a modern userjs should be:
 
 - Published on npm
 - Written in es module format
