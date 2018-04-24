@@ -24,7 +24,7 @@ For discoverability,
 
 Greasemonkey was born in 2005, even ealier than jQuery(2006), so is `GM.*` api. Back in those days it was a great help. But browsers nowadays are evolved vastly, we should make use of that.
 
-## You don't need `GM.*` api
+## Replacement for `GM.*` api
 
 - Headers
   - Metadata Block
