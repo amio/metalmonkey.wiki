@@ -1,8 +1,8 @@
 To userscript authors, here's what I think a modern userjs should be:
 
-- Published on npm
-- Written in es module format
-- Embrace modern browser api
+- Published on **npm**
+- Written in **es module** format
+- Embrace **modern [web api][web-api]**
 
 and here's why:
 
@@ -43,3 +43,4 @@ Greasemonkey was born in 2005, even ealier than jQuery(2006), so is `GM.*` api. 
   - `GM.xmlHttpRequest`
 
 [npm-security-policy]: https://www.npmjs.com/policies/security
+[web-api]: https://developer.mozilla.org/en-US/docs/Web/API
