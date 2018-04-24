@@ -18,7 +18,7 @@ and here's why:
 
 # Enter the age of every-green browser
 
-Greasemonkey was born in 2005, even ealier than jQuery(2006), so is `GM.*` api. Back in those days it was a great help. But browsers nowadays are evolved vastly and rapidly, we should make use of that.
+Greasemonkey was born in 2005, even ealier than jQuery(2006), so is `GM.*` api, back in those days it serves a great help. But browsers nowadays are evolved vastly and rapidly, we should make use of that.
 
 ## Replacement for `GM.*` api
 
