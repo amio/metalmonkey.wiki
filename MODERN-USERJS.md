@@ -12,13 +12,9 @@ and here's why:
 - npm has a reliable [security policy][npm-security-policy]
 - and a cdn companion - unpkg.com
 
-For discoverability,
-  - Prefix package name with `userjs-`
-  - Add `userjs` to keywords property
-
 # ES modules
 
-- Rock n roll! Standard wins!
+- Standard wins, rock n roll!
 
 # Embrace every-green browser
 
