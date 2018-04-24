@@ -2,7 +2,7 @@ To userscript authors, here's what I think a modern userjs should be:
 
 - Published on **npm**
 - Written in **es module** format
-- Embrace **modern [web api][web-api]**
+- Take advantage of **modern [web api][web-api]**
 
 and here's why:
 
