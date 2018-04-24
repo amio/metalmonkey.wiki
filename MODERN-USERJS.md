@@ -18,10 +18,28 @@ For discoverability,
 
 # ES modules
 
-- Rock n roll!
+- Rock n roll! Standard wins!
 
-# You don't need `GM_*` api
+# Embrace every-green browser
 
-Greasemonkey was born in 2005, even ealier than jQuery(2006), so is `GM_*` api. Back in those days it was a great help. But browsers nowadays are evolved vastly, we should make use of that.
+Greasemonkey was born in 2005, even ealier than jQuery(2006), so is `GM.*` api. Back in those days it was a great help. But browsers nowadays are evolved vastly, we should make use of that.
+
+## You don't need `GM.*` api
+
+- Headers
+  - Metadata Block
+  - `GM.info`
+- Resources
+  - `GM.getResourceUrl` 
+- Values
+  - `GM.setValue`
+  - `GM.getValue`
+  - `GM.listValue`
+  - `GM.deleteValue`
+- Others
+  - `GM.notification`
+  - `GM.openInTab`
+  - `GM.setClipboard`
+  - `GM.xmlHttpRequest`
 
 [npm-security-policy]: https://www.npmjs.com/policies/security
